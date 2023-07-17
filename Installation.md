@@ -66,16 +66,20 @@ X being the mod name you have installed.
 
 # Troubleshooting
 
-I Followed the steps but im getting errors?
-Most Errors can be solved by ensuring you have the latest Stable Eco Server, Not Staging, and ensuring you have EN Framework installed as well.
+**Q:** I Followed the steps but im getting errors?
 
-How do i know if i have the latest Versions?
-I usually post an announcement on the eco modding and eco official discords for each update, each of these posts is for the current stable eco version unless specifically stated otherwise,
+**A:** Most Errors can be solved by ensuring you have the latest Stable Eco Server, Not Staging, and ensuring you have EN Framework installed as well.
 
-I Followed the instructions but there are no files inside the elixr mods folder?
-This is usually because your hosting provider doesn't all dll files to be uploaded to the server, as all EM Mods are dll files you may need to contact their support team to have them installed/whitelisted.
+**Q:** How do i know if i have the latest Versions?
 
-None of these answers have helped me!
-Come chat with us on the eco modding community discord! Be sure to bring your error log so we can help you out!
+**A:** I usually post an announcement on the eco modding and eco official discords for each update, each of these posts is for the current stable eco version unless specifically stated otherwise,
+
+**Q:** I Followed the instructions but there are no files inside the elixr mods folder?
+
+**A:** This is usually because your hosting provider doesn't all dll files to be uploaded to the server, as all EM Mods are dll files you may need to contact their support team to have them installed/whitelisted.
+
+**Q:** None of these answers have helped me!
+
+**A:** Come chat with us on the eco modding community discord! Be sure to bring your error log so we can help you out!
 
 
