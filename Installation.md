@@ -80,6 +80,6 @@ X being the mod name you have installed.
 
 **Q:** None of these answers have helped me!
 
-**A:** Come chat with us on the eco modding community discord! Be sure to bring your error log so we can help you out!
+**A:** Come chat with us on the [Eco Modding Community Discord!](https://discord.com/invite/eco-mods-community-617269603093053440) Be sure to bring your error log so we can help you out!
 
 
