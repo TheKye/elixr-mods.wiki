@@ -1,5 +1,5 @@
 # Introduction
-### [Welcome](Welcome)
+### [Welcome](Home)
 
 # How To
 ### [Install](Installation)
