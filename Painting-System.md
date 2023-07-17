@@ -35,7 +35,7 @@ Each Paint Bucket is good for painting 100 Blocks before needing a fresh bucket.
 There currently is no way of "Topping" up the bucket, you must use them until empty and refil them that way.
 
 
-### Painting Blocks
+## Painting Blocks
 With your Paint Brush and Paint Buckets, now you just approach any block that has a color variant (Requires Other Mods for this Such as EM Colored Glass, Colored Concrete etc) you just right click the block you wish to paint, it should replace the block you painted with its colored version!
 
 If there are no supporting blocks it will tell you that this block can not be painted.
