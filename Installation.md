@@ -27,14 +27,19 @@ If you are on a local machine just goto the servers folder.
 Inside the Servers main folder you will see a few folders:
 
 Configs
+
 Mods
+
 Storage
 
 This is where the zip file should go.
 
 You can then either: 
+
 Extract Here
+
 or
+
 Browse the zip file
 
 ### Extract Here
@@ -53,6 +58,7 @@ If you see this folder then it should be installed correctly
 Another way you can check is by looking at your servers console as you turn it on, After "Loading Mods" you should see:
 
 Loading Eco.EM.Framework...
+
 Loading Eco.EM.x...
 
 X being the mod name you have installed.
